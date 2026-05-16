@@ -1,0 +1,192 @@
+/* --- Global Home Styles --- */
+.home-page {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #18181b;
+}
+
+/* --- Header Section --- */
+.header-section {
+  background: linear-gradient(rgba(24, 24, 27, 0.2), rgba(24, 24, 27, 0.9)), 
+              url('https://alwofod.sa/wp-content/uploads/2024/01/Tourism-in-the-Eastern-Province.jpg') center/cover no-repeat;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+  color: white;
+}
+
+.header-content {
+  max-width: 800px;
+}
+
+.header-badge {
+  display: inline-block;
+  background: rgba(109, 40, 217, 0.2);
+  color: #c084fc;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.header-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+
+.header-subtitle {
+  font-size: 1.2rem;
+  color: #d4d4d8; 
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.header-buttons {
+  display: flex;
+  justify-content: center;
+}
+
+.btn-explore {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #6d28d9;
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-explore:hover {
+  background: #5b21b6;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(109, 40, 217, 0.3);
+}
+
+/* --- Highlights Section --- */
+.highlights-section {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.section-header p {
+  color: #52525b;
+  font-size: 1.1rem;
+}
+
+/* Auto-fit Grid*/
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.highlight-card {
+  background: white;
+  padding: 40px 32px;
+  border-radius: 16px;
+  text-align: center;
+  border: 1px solid #f4f4f5;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-10px); /* Makes the card float up */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.icon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background: #f3e8ff;
+  color: #6d28d9;
+  border-radius: 50%;
+  margin-bottom: 24px;
+}
+
+.highlight-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.highlight-card p {
+  color: #52525b;
+  line-height: 1.6;
+}
+
+/* --- Call to Action Section --- */
+.cta-section {
+  background: #18181b;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.cta-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cta-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+}
+
+.cta-content p {
+  color: #a1a1aa;
+  font-size: 1.1rem;
+  margin-bottom: 32px;
+}
+
+.btn-book {
+  background: white;
+  color: #18181b;
+  border: none;
+  padding: 16px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-book:hover {
+  background: #e4e4e7;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+}

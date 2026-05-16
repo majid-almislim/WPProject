@@ -1,0 +1,68 @@
+.dining-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.dining-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.dining-header h1 {
+  font-size: 3rem;
+  color: #18181b;
+  margin-bottom: 12px;
+}
+
+.dining-header p {
+  font-size: 1.2rem;
+  color: #52525b;
+}
+
+.filter-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.btn-filter {
+  background: white;
+  border: 1px solid #e4e4e7;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #52525b;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-filter:hover {
+  background: #f4f4f5;
+  border-color: #d4d4d8;
+}
+
+.btn-filter.active {
+  background: #18181b;
+  color: white;
+  border-color: #18181b;
+}
+
+/* --- Dining Grid --- */
+.dining-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.no-results {
+  text-align: center;
+  grid-column: 1 / -1;
+  color: #71717a;
+  font-size: 1.2rem;
+  padding: 40px;
+}
